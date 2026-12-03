@@ -86,7 +86,7 @@
           "ingredients": ["Langostinos", "rebozado"],
           "description": "*Exquisito langostino en tempura*.\nCobertura crujiente y caliente con la ternura del langostino.",
           "is_fried": true,
-          "price": 2000,
+          "price": 2300,
           "image": "/images/rolls/langostino-rebozado.png",
           "pieces": 1
         },
@@ -100,7 +100,7 @@
           ],
           "description": "Langostino fresco y tierno sobre una base de arroz de sushi, sellado con una fina capa de alga nori.\nElegancia en un bocado.",
           "is_fried": false,
-          "price": 2100,
+          "price": 2500,
           "image": "/images/rolls/nigiri-langostino.png",
           "pieces": 1
         }
@@ -150,7 +150,7 @@
           ],
           "description": "*Tierno lomo de salmón de primera calidad* dispuesto sobre una base de arroz.",
           "is_fried": false,
-          "price": 2200,
+          "price": 2500,
           "image": "/images/rolls/nigiri-salmon.png",
           "pieces": 1
         }
